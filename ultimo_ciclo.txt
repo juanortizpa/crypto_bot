@@ -1,5 +1,4 @@
-[2026-12-10 14:24:26] [INFO ]   [ROT] asof=2026-12-09 regimen=OFF (BTC 50433 vs MA100 74399) objetivo=USDT 100% equity=$1000.00 dd=0.0%
-[2026-12-10 14:24:26] [INFO ]   [ROT] objetivo sin cambios — no se opera
+[2026-12-10 22:31:21] [INFO ]   [ROT] el cierre 2026-12-09 ya fue procesado — nada que hacer
 
   ROTACION — estado (activo)
   Capital inicial: $1000.00   Equity: $1000.00   P&L: +0.00%   DD desde pico: 0.0%
