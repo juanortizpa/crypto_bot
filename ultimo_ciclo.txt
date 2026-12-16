@@ -1,4 +1,4 @@
-[2026-12-16 11:44:27] [INFO ]   [ROT] el cierre 2026-12-15 ya fue procesado — nada que hacer
+[2026-12-16 17:07:40] [INFO ]   [ROT] el cierre 2026-12-15 ya fue procesado — nada que hacer
 
   ROTACION — estado (activo)
   Capital inicial: $1000.00   Equity: $1000.00   P&L: +0.00%   DD desde pico: 0.0%
